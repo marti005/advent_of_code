@@ -1,1 +1,5 @@
 input.clj
+.calva
+.clj-kondo
+.lsp
+.nrepl-port
